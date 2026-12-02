@@ -1,12 +1,11 @@
 :root {
-  --papel: #F4ECE0;
-  --salvia: #C3CBB0;
-  --musgo: #7E8C68;
-  --cafe-leite: #D8BFA3;
-  --terracota: #C4876A;
-  --madeira: #8A6347;
-  --tinta: #3A2E28;
-  --tinta-suave: #6B5A4E;
+  --papel: #FBF6EC;
+  --tinta: #1E1A16;
+  --tinta-suave: #3B342D;
+  --apagado: #6B6258;
+  --linha: #E4DACB;
+  --musgo: #6E7F3A;
+  --kraft: #D9B88F;
 }
 * { box-sizing: border-box; }
 html { background: var(--papel); }
@@ -14,72 +13,81 @@ body {
   margin: 0;
   background: var(--papel);
   color: var(--tinta);
-  font-family: "Nunito Sans", sans-serif;
+  font-family: "Work Sans", sans-serif;
   font-size: 18px;
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
-.wrap { max-width: 640px; margin: 0 auto; padding: 0 20px; }
+.wrap { max-width: 640px; margin: 0 auto; padding: 0 24px; }
 a { color: var(--musgo); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-a:hover { color: var(--madeira); }
+a:hover { color: var(--tinta); }
 
-.topo { padding: 56px 0 32px; border-bottom: 1px solid var(--cafe-leite); }
+.topo { padding: 56px 0 30px; border-bottom: 1.5px solid var(--linha); }
 .marca {
-  font-family: "League Gothic", sans-serif;
-  font-size: 64px; line-height: 1; letter-spacing: 0.5px;
-  color: var(--madeira); text-decoration: none;
+  font-family: "Instrument Serif", serif; font-style: italic;
+  font-size: 60px; line-height: 0.95; letter-spacing: -1px;
+  color: var(--tinta); text-decoration: none;
 }
-.marca:hover { color: var(--madeira); }
+.marca:hover { color: var(--tinta); }
 .lema {
   margin: 10px 0 0; color: var(--tinta-suave);
-  font-family: "Fraunces", serif; font-style: italic; font-size: 17px;
+  font-family: "Instrument Serif", serif; font-size: 20px;
 }
 
 main { padding: 40px 0 64px; }
 
 .lista { list-style: none; margin: 0; padding: 0; }
-.lista li { padding: 22px 0; border-bottom: 1px dashed var(--cafe-leite); }
+.lista li { padding: 24px 0; border-bottom: 1px dashed var(--linha); }
 .lista li:last-child { border-bottom: 0; }
-.lista a { text-decoration: none; }
+.lista a { text-decoration: none; color: var(--tinta); }
 .lista .titulo {
-  font-family: "League Gothic", sans-serif;
-  font-size: 34px; line-height: 1.1; color: var(--madeira);
+  display: block;
+  font-family: "Instrument Serif", serif;
+  font-size: 40px; line-height: 1.05; color: var(--tinta);
 }
-.lista a:hover .titulo { color: var(--terracota); }
+.lista a:hover .titulo { color: var(--musgo); }
 .data {
-  display: block; font-size: 14px; color: var(--musgo);
-  letter-spacing: 0.3px; margin-bottom: 4px;
+  display: block; font-size: 12px; font-weight: 600; color: var(--apagado);
+  letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 8px;
 }
-.resumo { margin: 6px 0 0; color: var(--tinta-suave); font-size: 16px; }
+.resumo { margin: 8px 0 0; color: var(--tinta-suave); font-size: 16px; }
 
 .post h1 {
-  font-family: "League Gothic", sans-serif; font-weight: 400;
-  font-size: 52px; line-height: 1.05; color: var(--madeira);
+  font-family: "Instrument Serif", serif; font-weight: 400;
+  font-size: 58px; line-height: 0.95; letter-spacing: -1px; color: var(--tinta);
   margin: 0 0 6px;
 }
-.post .corpo { margin-top: 36px; }
+.post .corpo { margin-top: 36px; color: var(--tinta-suave); }
 .post .corpo p { margin: 0 0 1.4em; }
 .post blockquote, .post .destaque {
-  margin: 2em 0; padding: 4px 0 4px 20px;
-  border-left: 2px solid var(--terracota);
-  font-family: "Fraunces", serif; font-style: italic;
-  font-size: 21px; color: var(--madeira);
+  margin: 2em 0; padding: 0;
+  font-family: "Instrument Serif", serif; font-style: italic;
+  font-size: 28px; line-height: 1.3; color: var(--tinta);
 }
 .post blockquote p { margin: 0; }
-.voltar { display: inline-block; margin-top: 40px; font-size: 15px; }
+.assinatura {
+  display: block; margin-top: 36px;
+  font-family: "Caveat", cursive; font-weight: 700; font-size: 38px; line-height: 1;
+  color: var(--musgo);
+}
+.voltar { display: inline-block; margin-top: 28px; font-size: 15px; font-weight: 600; }
 
 .rodape {
-  padding: 28px 0 48px; border-top: 1px solid var(--cafe-leite);
-  font-size: 14px; color: var(--tinta-suave);
+  display: flex; justify-content: space-between; align-items: center; gap: 16px;
+  padding: 28px 0 48px; border-top: 1.5px solid var(--linha);
+  font-size: 13px; color: var(--apagado);
 }
-.rodape .ponto {
-  display: inline-block; width: 8px; height: 8px; border-radius: 50%;
-  background: var(--salvia); margin: 0 8px 1px; vertical-align: middle;
+.rodape .frase {
+  display: block;
+  font-family: "Caveat", cursive; font-weight: 700; font-size: 28px; line-height: 1;
+  color: var(--musgo);
 }
+.rodape .selo { flex-shrink: 0; }
 
 @media (max-width: 480px) {
   body { font-size: 17px; }
   .topo { padding-top: 40px; }
-  .marca { font-size: 54px; }
-  .post h1 { font-size: 44px; }
+  .marca { font-size: 52px; }
+  .post h1 { font-size: 46px; }
+  .lista .titulo { font-size: 34px; }
 }
